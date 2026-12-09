@@ -1,6 +1,6 @@
 package Arrays.Exercise;
 
-import java.util.HashMap;
+// import java.util.HashMap;
 
 public class SingleNumber {
     public static void main(String[] args) {
