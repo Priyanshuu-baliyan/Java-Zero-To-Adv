@@ -10,4 +10,5 @@ public class PowerOfTwo {
         else if(n < 1 || n % 2 != 0) return false;
         return pow2(n/2);
     }
+    // revision
 }
